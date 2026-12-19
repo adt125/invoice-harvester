@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 873 >>
+stream
+BT /F1 16 Tf 50 750 Td (SYNTHETIC INVOICE - LAYOUT A) Tj ET
+BT /F1 11 Tf 50 720 Td (Invoice Date: 12-03-2026) Tj ET
+BT /F1 9 Tf 55 635 Td (No) Tj ET
+BT /F1 9 Tf 95 635 Td (Description) Tj ET
+BT /F1 9 Tf 305 635 Td (Quantity) Tj ET
+BT /F1 9 Tf 390 635 Td (Unit Price) Tj ET
+BT /F1 9 Tf 470 635 Td (Amount) Tj ET
+BT /F1 9 Tf 60 610 Td (1) Tj ET
+BT /F1 9 Tf 95 610 Td (Apples) Tj ET
+BT /F1 9 Tf 315 610 Td (2) Tj ET
+BT /F1 9 Tf 400 610 Td (2.75) Tj ET
+BT /F1 9 Tf 480 610 Td (5.50) Tj ET
+BT /F1 9 Tf 60 585 Td (2) Tj ET
+BT /F1 9 Tf 95 585 Td (Tea) Tj ET
+BT /F1 9 Tf 315 585 Td (1) Tj ET
+BT /F1 9 Tf 400 585 Td (8.00) Tj ET
+BT /F1 9 Tf 480 585 Td (8.00) Tj ET
+0.8 w
+50 650 m 550 650 l S
+50 625 m 550 625 l S
+50 600 m 550 600 l S
+50 575 m 550 575 l S
+50 575 m 50 650 l S
+90 575 m 90 650 l S
+300 575 m 300 650 l S
+385 575 m 385 650 l S
+465 575 m 465 650 l S
+550 575 m 550 650 l S
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1235
+%%EOF
