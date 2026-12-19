@@ -1,6 +1,5 @@
 .env
 **/.env
-**/invoice-processor-499409-18f4bcaededa.json
 **/*service-account*.json
 **/*service_account*.json
 tag_cache.json
