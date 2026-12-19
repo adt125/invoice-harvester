@@ -1,5 +1,5 @@
 ---
-name: invoice-harvestor
+name: invoice-harvester
 description: Drop invoice PDFs into a folder and get an itemized monthly spreadsheet. Extract line items locally, tag descriptions using user-approved categories, and report totals without requiring Google, Microsoft, or Gemini accounts.
 ---
 
