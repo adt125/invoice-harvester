@@ -47,3 +47,5 @@ OCR or manual review.
 ## Listing description
 
 Drop in PDFs, get an itemized monthly spreadsheet.
+
+License: MIT
